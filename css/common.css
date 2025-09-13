@@ -1,0 +1,250 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fafafa;
+  color: #212121;
+  line-height: 1.5;
+}
+
+img {
+    display: block;
+    /* max-width: 100%; */
+    /* object-fit: cover; */
+    /* height: auto; */
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+#categories {
+  background-color: #fff;
+  width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 8px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.item {
+  background-color: #F6F6FE;
+  border-radius: 8px;
+  padding: 16px 16px 8px;
+}
+.title-categories {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  margin: 0 0 16px 0;
+  color: #2E2F42;
+}
+
+.list-items {
+  width: 360px;
+  height: 40px;
+  line-height: 40px;
+  color: #2E2F42;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  padding-left: 16px;
+  margin-bottom: 8px;
+}
+.task-three-wrapper{
+  max-width: 408px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#name-input {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2E2F42;
+  width: 360px;
+  height: 40px;
+  border-radius: 4px;
+  opacity: 1;
+  border: 1px solid #808080;
+  padding-left: 16px;
+  margin-bottom: 16px;
+}
+
+.title-task-three {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  color: #2E2F42;
+  margin: 0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 408px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-label {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2E2F42;
+  margin-bottom: 8px;
+}
+
+.form-input {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  outline: none;
+  height: 40px;
+  color: #2E2F42;
+  border-radius: 4px;
+  border: 1px solid #808080;
+  padding-left: 16px;
+  margin-bottom: 8px;
+}
+.form-input:hover, .form-input:focus {
+  border: 1px solid #000000;
+}
+.form-button {
+  width: 88px;
+  height: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  background-color: #4E75FF;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  margin-top: 8px;
+}
+.form-button:hover {
+  background-color: #6C8CFF;
+}
+
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 345px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 100px 0px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.widget-text {
+  color: #2E2F42;
+  margin: 0 0 16px 0;
+}
+
+.change-color {
+  width: 148px;
+  height: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  background-color: #4E75FF;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+}
+
+.task-six-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#controls {
+  display: flex;
+  background-color: #F6F6FE;
+  border-radius: 8px;
+  gap: 16px;
+  padding: 32px;
+}
+.controls-input {
+  width: 150px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #808080;
+}
+.controls-btn-create {
+  width: 120px;
+  height: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  background-color: #4E75FF;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+}
+.controls-btn-create:hover {
+  background-color: #6C8CFF;
+}
+.controls-btn-destroy {
+  width: 120px;
+  height: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  background-color: #FF4E4E;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+}
+.controls-btn-destroy:hover {
+  background-color: #FF7070;
+}
+#boxes {
+  display: flex;
+  flex-wrap: wrap;
+  width: 488px;
+  background-color: #F6F6FE;
+  border-radius: 8px;
+  gap: 44px;
+  padding: 32px 28px 32px 32px;
+}
